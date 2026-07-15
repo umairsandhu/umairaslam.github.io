@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Umair Aslam — Co-founder & CEO, Markaz</title>
+<meta name="description" content="Co-founder and CEO of Markaz Technologies (YC W22). Building social commerce infrastructure in Pakistan, and an AI-first operating model to run it." />
+<meta property="og:title" content="Umair Aslam — Co-founder & CEO, Markaz" />
+<meta property="og:description" content="Building social commerce infrastructure in Pakistan, and an AI-first operating model to run it." />
+<meta property="og:type" content="profile" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EFEDE7; --paper-2:#E6E3DB; --ink:#16191D; --ink-soft:#6C7178;
+    --rule:#D5D2C9; --signal:#1B3BD6; --stamp:#0F7A5A;
+    --mono:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --serif:"Source Serif 4", Georgia, serif; --spine:22px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--serif); font-size:18px; line-height:1.6; -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:860px; margin:0 auto; padding:0 28px 120px;}
+  a{color:var(--signal); text-decoration:none; border-bottom:1px solid rgba(27,59,214,.28);}
+  a:hover{border-bottom-color:var(--signal);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--signal); outline-offset:3px;}
+  .eyebrow{font-family:var(--mono); font-size:11px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-soft);}
+  header{padding:88px 0 56px; border-bottom:1px solid var(--rule);}
+  .prompt{font-family:var(--mono); font-size:13px; color:var(--ink-soft); margin-bottom:26px;}
+  .prompt .caret{display:inline-block; width:8px; height:15px; background:var(--signal); vertical-align:-2px; margin-left:2px; animation:blink 1.1s steps(1) infinite;}
+  @keyframes blink{50%{opacity:0;}}
+  @media (prefers-reduced-motion: reduce){ .prompt .caret{animation:none;} }
+  h1{font-family:var(--mono); font-weight:700; font-size:clamp(34px, 6.2vw, 62px); line-height:1.02; letter-spacing:-.035em; margin:0 0 22px; text-transform:uppercase;}
+  h1 .dim{color:var(--ink-soft); font-weight:500;}
+  .lede{font-size:21px; max-width:56ch; margin:0 0 30px;}
+  .facts{display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0;}
+  .facts li{font-family:var(--mono); font-size:12px; font-weight:500; letter-spacing:.02em; padding:5px 10px; border:1px solid var(--rule); background:var(--paper-2);}
+  .facts li.stamp{color:var(--stamp); border-color:rgba(15,122,90,.35); background:rgba(15,122,90,.06);}
+  section{padding:64px 0; border-bottom:1px solid var(--rule);}
+  section:last-of-type{border-bottom:none;}
+  h2{font-family:var(--mono); font-size:13px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-soft); margin:0 0 34px;}
+  h2::before{content:"## "; color:var(--signal);}
+  .now p{max-width:62ch;}
+  .now p:first-of-type{margin-top:0;}
+  .log{list-style:none; margin:0; padding:0; position:relative;}
+  .log::before{content:""; position:absolute; left:calc(var(--spine) / 2 - 1px); top:6px; bottom:6px; width:2px; background:var(--rule);}
+  .commit{position:relative; padding:0 0 34px calc(var(--spine) + 22px);}
+  .commit:last-child{padding-bottom:0;}
+  .commit::before{content:""; position:absolute; left:0; top:7px; width:var(--spine); height:var(--spine); border-radius:50%; background:var(--paper); border:2px solid var(--ink);}
+  .commit.head::before{background:var(--signal); border-color:var(--signal); box-shadow:0 0 0 5px rgba(27,59,214,.14);}
+  .commit-meta{font-family:var(--mono); font-size:12px; color:var(--ink-soft); margin-bottom:4px;}
+  .hash{color:var(--signal); font-weight:600;}
+  .commit-title{font-family:var(--mono); font-size:16px; font-weight:600; letter-spacing:-.01em; margin:0 0 6px;}
+  .commit-body{margin:0; color:#33383F; max-width:60ch; font-size:17px;}
+  .principle{display:grid; grid-template-columns:1fr; gap:10px; padding:26px 0; border-top:1px dashed var(--rule);}
+  .principle:first-of-type{border-top:none; padding-top:0;}
+  blockquote{margin:0; font-family:var(--mono); font-size:19px; font-weight:500; line-height:1.45; letter-spacing:-.015em; color:var(--ink); text-wrap:balance;}
+  blockquote::before{content:"\201C";}
+  blockquote::after{content:"\201D";}
+  .attrib{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft);}
+  .gloss{margin:0; font-size:17px; color:#33383F; max-width:62ch; padding-left:16px; border-left:2px solid var(--signal);}
+  .gloss::before{content:"// "; font-family:var(--mono); color:var(--signal); font-size:15px;}
+  .links{list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:26px; font-family:var(--mono); font-size:14px;}
+  footer{padding:40px 0 0; font-family:var(--mono); font-size:11px; letter-spacing:.06em; color:var(--ink-soft);}
+  .reveal{opacity:0; transform:translateY(10px); transition:opacity .5s ease, transform .5s ease;}
+  .reveal.in{opacity:1; transform:none;}
+  @media (prefers-reduced-motion: reduce){ .reveal{opacity:1; transform:none; transition:none;} }
+  @media (max-width:640px){
+    body{font-size:17px;} header{padding:56px 0 40px;} section{padding:48px 0;}
+    .lede{font-size:19px;} blockquote{font-size:17px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="prompt">umair@markaz:~$ whoami<span class="caret"></span></div>
+    <h1>Umair Aslam<br /><span class="dim">Co-founder & CEO,<br />Markaz</span></h1>
+    <p class="lede">
+      I build commerce infrastructure for the people the formal economy skipped. Markaz is Pakistan's
+      largest social commerce and reselling platform &mdash; tens of thousands of resellers running a
+      storefront out of a WhatsApp thread, with sourcing, payments and last-mile carrying the weight behind them.
+    </p>
+    <ul class="facts">
+      <li class="stamp">YC W22</li>
+      <li>Karachi / Lahore / Rawalpindi</li>
+      <li>Commonwealth Scholar</li>
+      <li>12 yrs &mdash; fintech & telco</li>
+    </ul>
+  </header>
+
+  <section class="now reveal">
+    <h2>Now</h2>
+    <p>
+      Three things have my attention. <strong>Rewiring Markaz to be AI-first</strong> &mdash; not an AI
+      feature bolted onto an ops team, but an operating model where the default way to answer a question
+      is to ask the system, not to open a spreadsheet.
+    </p>
+    <p>
+      <strong>AXIOS</strong>, the internal system that makes the company queryable: a semantic layer over
+      Postgres, so "why did contribution margin drop in Multan last week" is one question, not four
+      analysts and a Tuesday. Markaz is customer zero. If it holds, it ships as a product.
+    </p>
+    <p>
+      <strong>Saudi Arabia</strong> &mdash; a sourcing thesis, not a marketplace clone. SABER-compliant
+      China-to-KSA rails for merchants who already have the demand and can't get supply reliably. Five
+      falsifiable tests, and the kill criteria written down before we started.
+    </p>
+  </section>
+
+  <section class="reveal">
+    <h2>Commit log</h2>
+    <ol class="log">
+      <li class="commit head">
+        <div class="commit-meta"><span class="hash">a41f0c2</span> &middot; HEAD &rarr; main &middot; 2026</div>
+        <p class="commit-title">feat: make the company queryable</p>
+        <p class="commit-body">
+          AXIOS. An AI-first operating model, a semantic layer over the warehouse, and the uncomfortable
+          question of which processes should survive the rewrite.
+        </p>
+      </li>
+      <li class="commit">
+        <div class="commit-meta"><span class="hash">7d9be13</span> &middot; 2025</div>
+        <p class="commit-title">refactor: pivot to what actually sells</p>
+        <p class="commit-body">
+          Took GMV down on purpose. Cut the categories that bought growth with cash and rebuilt around
+          women's fashion, the segment where resellers actually repeat. Contribution margin over vanity.
+        </p>
+      </li>
+      <li class="commit">
+        <div class="commit-meta"><span class="hash">3ca77e8</span> &middot; 2024</div>
+        <p class="commit-title">feat: own the last mile</p>
+        <p class="commit-body">
+          Logistics and fintech as first-class segments, not line items. A COD economy runs on trust,
+          and trust is a delivery promise you can keep.
+        </p>
+      </li>
+      <li class="commit">
+        <div class="commit-meta"><span class="hash">0b5e41d</span> &middot; 2022</div>
+        <p class="commit-title">init: Markaz Technologies (YC W22)</p>
+        <p class="commit-body">
+          Founded with Shoaib, Sameel and Fawad. The bet: give anyone with a phone and a network a
+          storefront, and the supply chain to stand behind it.
+        </p>
+      </li>
+      <li class="commit">
+        <div class="commit-meta"><span class="hash">f10a9c4</span> &middot; 2010&ndash;2021</div>
+        <p class="commit-title">chore: twelve years in fintech and telcos</p>
+        <p class="commit-body">
+          Learned how payments really move in this market, how distribution actually reaches a village,
+          and how much of both is held together by people, not systems.
+        </p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="reveal">
+    <h2>Operating principles, borrowed</h2>
+    <div class="principle">
+      <blockquote>Focus is a matter of deciding what things you're not going to do.</blockquote>
+      <div class="attrib">John Carmack</div>
+      <p class="gloss">The GMV decline was a decision, not an accident. The list of things we stopped doing was longer than the list of things we started.</p>
+    </div>
+    <div class="principle">
+      <blockquote>If you aren't sure which way to do something, do it both ways.</blockquote>
+      <div class="attrib">John Carmack &middot; Slashdot, 2002</div>
+      <p class="gloss">Cheaper than a strategy offsite. Most of our category calls were settled by running both and reading the margin.</p>
+    </div>
+    <div class="principle">
+      <blockquote>Sometimes, the elegant implementation is just a function.</blockquote>
+      <div class="attrib">John Carmack</div>
+      <p class="gloss">Half of what a startup calls a platform is a spreadsheet that outgrew its author. Ship the function first.</p>
+    </div>
+    <div class="principle">
+      <blockquote>You can prematurely optimize maintainability, flexibility, security, and robustness just like you can performance.</blockquote>
+      <div class="attrib">John Carmack &middot; 2014</div>
+      <p class="gloss">Also true of org design. We have rebuilt processes that were built for a scale we never reached.</p>
+    </div>
+    <div class="principle">
+      <blockquote>Low-level programming is good for the programmer's soul.</blockquote>
+      <div class="attrib">John Carmack</div>
+      <p class="gloss">The CEO version: sit with a reseller, watch one order fail. No dashboard survives contact with the actual customer.</p>
+    </div>
+    <div class="principle">
+      <blockquote>Programming is not a zero-sum game.</blockquote>
+      <div class="attrib">John Carmack</div>
+      <p class="gloss">Why I build in public. Nothing we've learned about social commerce in Pakistan is worth less for being shared.</p>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>Elsewhere</h2>
+    <ul class="links">
+      <li><a href="https://www.linkedin.com/in/YOUR-HANDLE/">LinkedIn &#8599;</a></li>
+      <li><a href="https://github.com/umairsandhu">GitHub &#8599;</a></li>
+      <li><a href="https://x.com/YOUR-HANDLE">X &#8599;</a></li>
+      <li><a href="mailto:you@markaz.app">Email &#8599;</a></li>
+    </ul>
+    <footer>Built as a static page. No tracking, no cookie banner, nothing to accept.</footer>
+  </section>
+</div>
+<script>
+  const els = document.querySelectorAll('.reveal');
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    els.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(function (el) { io.observe(el); });
+  }
+</script>
+</body>
+</html>
